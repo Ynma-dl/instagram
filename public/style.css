@@ -1,0 +1,68 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fafafa;
+  height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+.wrap { width: 100%; display: flex; justify-content: center; }
+
+.card {
+  width: 350px;
+  background: #fff;
+  border: 1px solid #dbdbdb;
+  padding: 32px;
+  text-align: center;
+}
+
+.brand .glyph {
+  font-size: 42px;
+  line-height: 1;
+}
+.brand h1 {
+  margin: 6px 0 18px;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.notice {
+  font-size: 12px;
+  color: #b00020;
+  background: #fff5f6;
+  border: 1px solid #ffd1d6;
+  padding: 8px;
+  margin-bottom: 12px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  background: #fafafa;
+  border: 1px solid #dbdbdb;
+  border-radius: 3px;
+}
+
+button {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  background: #3897f0;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover { background: #318ce7; }
+
+.divider {
+  display: flex; align-items: center; margin: 18px 0;
+}
+.divider span { flex: 1; height: 1px; background: #dbdbdb; }
+.divider p { margin: 0 10px; font-size: 12px; color: #999; }
+
+.muted { font-size: 12px; color: #999; }

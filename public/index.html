@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Socialyx • Connexion</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="wrap">
+  <div class="card">
+    <div class="brand">
+      <div class="glyph">◎</div>
+      <h1>Socialyx</h1>
+    </div>
+
+    <div class="notice">
+      ⚠️ LAB DE SÉCURITÉ — comptes factices uniquement
+    </div>
+
+    <form method="POST" action="/login" id="loginForm">
+      <input name="username" placeholder="Nom d’utilisateur ou email" required />
+      <input name="password" type="password" placeholder="Mot de passe" required />
+      <button type="submit">Se connecter</button>
+    </form>
+
+    <div class="divider"><span></span><p>OU</p><span></span></div>
+    <p class="muted">Démo pédagogique (LAN)</p>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
